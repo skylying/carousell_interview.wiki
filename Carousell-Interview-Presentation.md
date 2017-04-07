@@ -68,7 +68,7 @@ There are many services in PJ relies on Redis. In Redis official document there 
 
 It’s relatively easy, we only need to set `Redis` timeout to kill the idled connection. We can also add an application hook to close `Redis` connection when application was killed (We haven’t tried this yet.)
 
-### Multiple Internal Connection Issue
+### Internal Task Queue issue
 For example, if I want to get user information from User Service. The work flow should be Login in A Service => Check member status in B Service  => Get Info from C Service. 
 If the series of request failed at B service, should we rollback the A request? or should we proceed to C service ? 
 
