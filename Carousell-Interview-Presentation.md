@@ -5,7 +5,7 @@ The project  I'm working on is an IoT(Internet Of Things) Security solution, (I'
 
 Since PJ is still developing, there will be more and more feature request coming in. The scope of PJ is pretty huge, so we’d like to leverage the extensibility, scalability and flexibility of Microservice. There are also other reasons such as Microservice somehow had become a technical trend, Microservice makes task assignment easier (We also have DevOps team, which means application development and deployment can be totally separated.)
 
-
+[[https://github.com/skylying/carousell_interview/blob/master/atom.png]]
 
 This is our current backend structure, few things I’d like to highlight : 
 
