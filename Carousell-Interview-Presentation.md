@@ -45,7 +45,7 @@ Since every service shares pretty much the same application structure, there are
 
 > Solution 
 
-We try to minimize necessary application resource in each docker container, for example in Nginx service, we use Alpine Linux based docker image to reduce the cost of computing resource.
+We try to minimize necessary application resource in each docker container, for example in Nginx service, we use `Alpine Linux` based docker image to reduce the cost of computing resource.
 
 ### Version Control
 Since each service has its own version tag, it’s very difficult to determine an overall version combined every service. Plus we have database schema dependency every time we upgrade a individual service.
